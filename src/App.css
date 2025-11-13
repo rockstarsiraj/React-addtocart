@@ -1,0 +1,38 @@
+.back{
+   background: radial-gradient(ellipse at top, #44403c, #78716c, #d6d3d1);
+   color:white;
+   margin:20px;
+   padding:20px;
+   text-align:center;
+}
+.style{
+  border-radius: 5px;
+  margin:20px;
+  background: lightgreen;
+  color:black;
+}
+.AddStyle{
+  background: linear-gradient(to bottom left, #84cc16, #22c55e, #16a34a);
+  font-size: 24px;
+  font-weight: bold;
+  font-family: "roboto";
+  margin:20px;
+  padding:15px;
+  height:20px;
+  text-decoration: dotted  underline;
+  
+}
+.Cart{
+  background: linear-gradient(to right, #14b8a6, #0891b2, #1d4ed8);
+   color:white;
+   margin:20px;
+   padding:20px;
+   text-align:center;
+
+}
+.Removestyle{
+  background-color: lightcoral;
+  border-radius: 5px;
+  margin:20px;
+  color:black
+}
